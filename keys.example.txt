@@ -1,0 +1,9 @@
+# 代码讲解助手的 API key —— 把 key 粘贴到下面一行（替换掉示例），保存即可，不用重启
+# 程序按 key 的样子自动选接口：
+#   sk-ant-…        → Anthropic（默认模型 claude-sonnet-5-5）
+#   其他 sk-…       → DeepSeek（默认模型 deepseek-flash）
+#   另写 base_url=  → 发到该 OpenAI 兼容地址（Kimi、通义、OpenAI 等）
+# 只用第一个 key；想换就把要用的那个挪到最前面，或把其他的加 # 注释掉
+# 可选：model=deepseek-v4-pro   指定模型
+
+在这里粘贴你的key

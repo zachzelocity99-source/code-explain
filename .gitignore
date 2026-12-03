@@ -1,0 +1,11 @@
+# 真实 key：只放在本机，永远不要提交
+keys.txt
+# 编译产物
+bin/
+CodeExplain.app/
+# 个人数据：收藏、AI 总结、导出、AI 收录的词条
+notebook/*
+!notebook/.gitkeep
+glossary/user.json
+*.bak*
+.DS_Store
